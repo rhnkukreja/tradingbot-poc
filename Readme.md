@@ -5,7 +5,7 @@ Analyzes OHLC stock data to classify market regimes (Bullish, Bearish, Sideways)
 ## Usage
 
 ```bash
-python market_regime_classifier.py data.csv
+python main.py
 ```
 
 Output:
